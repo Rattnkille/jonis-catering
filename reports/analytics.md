@@ -1,36 +1,33 @@
 # Cloudflare Web Analytics – Bericht
 
-> Automatisch generiert am 2026-11-30 18:47 UTC.
-> Zeitraum: **2026-11-01 bis 2026-11-30** (letzte 30 Tage). Quelle: Cloudflare Web Analytics (RUM), cookieless.
+> Automatisch generiert am 2026-12-07 18:52 UTC.
+> Zeitraum: **2026-11-08 bis 2026-12-07** (letzte 30 Tage). Quelle: Cloudflare Web Analytics (RUM), cookieless.
 
 ## Überblick
 
 | Kennzahl | Letzte 7 Tage | Letzte 30 Tage |
 |---|---|---|
-| Seitenaufrufe | 110 | 310 |
-| Besuche | 60 | 230 |
+| Seitenaufrufe | 100 | 300 |
+| Besuche | 60 | 200 |
 
 ## Automatische Auswertung
 
-- **Seitenaufrufe (7 Tage):** 110 — Trend ggü. Vorwoche: ▼ -21 %
+- **Seitenaufrufe (7 Tage):** 100 — Trend ggü. Vorwoche: ▼ -17 %
 - **Besuche (7 Tage):** 60
-- **Stärkste Quelle:** jonis-catering.de (80 Aufrufe)
-- **Beliebteste Seite:** / (290 Aufrufe)
-- **Was heißt das:** Diese Woche 110 Seitenaufrufe bei 60 Besuchen, Trend ▼ -21 % zur Vorwoche.
+- **Stärkste Quelle:** jonis-catering.de (100 Aufrufe)
+- **Beliebteste Seite:** / (280 Aufrufe)
+- **Was heißt das:** Diese Woche 100 Seitenaufrufe bei 60 Besuchen, Trend ▼ -17 % zur Vorwoche.
 - **Nächster Schritt:** Quelle "jonis-catering.de" weiter ausbauen und die Anfragen pro Woche danebenlegen.
 
 **Hinweise:**
-- Deutlicher Rückgang ggü. Vorwoche (>20 %). Quellen prüfen: Ist eine wichtige Referrer-Quelle weggebrochen?
+- Keine Auffälligkeiten — Werte im erwartbaren Rahmen.
 
-**Messprüfung:** Der konfigurierte Site-Tag "558d48c00c6d4458ac8390fbc7f5b566" liefert keine Daten. Automatisch auf den einzigen Site-Tag mit Daten umgestellt: af3abe79317047409c83bc3b871404e3 (310 Aufrufe). Dauerhaft fixen: diesen Wert als Secret CLOUDFLARE_SITE_TAG eintragen.
+**Messprüfung:** Der konfigurierte Site-Tag "558d48c00c6d4458ac8390fbc7f5b566" liefert keine Daten. Automatisch auf den einzigen Site-Tag mit Daten umgestellt: af3abe79317047409c83bc3b871404e3 (300 Aufrufe). Dauerhaft fixen: diesen Wert als Secret CLOUDFLARE_SITE_TAG eintragen.
 
 ## Verlauf pro Tag
 
 | Datum | Seitenaufrufe | Besuche |
 |---|---|---|
-| 2026-11-02 | 20 | 10 |
-| 2026-11-03 | 20 | 20 |
-| 2026-11-06 | 20 | 20 |
 | 2026-11-10 | 50 | 50 |
 | 2026-11-11 | 20 | 20 |
 | 2026-11-13 | 10 | 10 |
@@ -45,14 +42,17 @@
 | 2026-11-25 | 10 | 0 |
 | 2026-11-26 | 10 | 10 |
 | 2026-11-29 | 10 | 10 |
+| 2026-12-01 | 10 | 0 |
+| 2026-12-04 | 30 | 20 |
+| 2026-12-06 | 10 | 0 |
 
 
 ## Top-Quellen (Referrer)
 
 | Referrer-Host | Seitenaufrufe |
 |---|---|
-| (direkt/unbekannt) | 170 |
-| jonis-catering.de | 80 |
+| (direkt/unbekannt) | 140 |
+| jonis-catering.de | 100 |
 | www.google.com | 50 |
 | www.facebook.com | 10 |
 
@@ -61,7 +61,7 @@
 
 | Pfad | Seitenaufrufe |
 |---|---|
-| / | 290 |
+| / | 280 |
 | /firmenfeier-pizza-catering-bremen/ | 10 |
 | /hochzeit-pizza-catering-bremen/ | 10 |
 
@@ -70,7 +70,7 @@
 
 | Land | Seitenaufrufe |
 |---|---|
-| DE | 220 |
+| DE | 210 |
 | US | 20 |
 | GB | 20 |
 | FR | 10 |
@@ -84,21 +84,20 @@
 
 | Gerätetyp | Seitenaufrufe |
 |---|---|
-| desktop | 160 |
-| mobile | 150 |
+| mobile | 160 |
+| desktop | 140 |
 
 
 ## Browser
 
 | Browser | Seitenaufrufe |
 |---|---|
-| Chrome | 80 |
-| ChromeMobile | 70 |
-| MobileSafari | 60 |
+| MobileSafari | 90 |
+| Chrome | 70 |
+| ChromeMobile | 60 |
 | Unknown | 20 |
-| ChromeHeadless | 20 |
 | Firefox | 20 |
 | ChromeDerivative | 20 |
+| ChromeHeadless | 10 |
 | Safari | 10 |
-| SamsungInternet | 10 |
 
