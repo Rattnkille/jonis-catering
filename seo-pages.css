@@ -126,3 +126,9 @@ h3 { font-size: 1.25rem; }
   html { scroll-behavior: auto; }
   .button { transition: none; }
 }
+
+/* Rechtsseiten (Impressum, Datenschutz) */
+.legal .container { max-width: 820px; }
+.legal h2 { margin-bottom: 24px; }
+.legal h3 { margin-top: 28px; margin-bottom: 8px; font-size: 1.1rem; }
+.legal p { color: var(--muted); }
