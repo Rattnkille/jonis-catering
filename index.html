@@ -3976,6 +3976,7 @@
                 <div class="footer-legal">
                     <a href="/impressum/">Impressum</a>
                     <a href="/datenschutz/">Datenschutz</a>
+                    <a href="#cookie-einstellungen" class="js-consent-open">Cookie-Einstellungen</a>
                     <a href="/pizza-catering-delmenhorst/">Pizza Catering Delmenhorst</a>
                     <a href="/pizza-catering-oldenburg/">Pizza Catering Oldenburg</a>
                 </div>
@@ -4049,12 +4050,16 @@
             <h3>8. Google Search Console</h3>
             <p>Zur Verifizierung des Eigentums an dieser Website und zur Auswertung von Suchanfragen-Statistiken nutzen wir die Google Search Console (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Die Verifizierung erfolgt über ein HTML-Meta-Tag und erhebt keine personenbezogenen Daten der Websitebesucher:innen. Die Search Console wertet anonymisierte, aggregierte Daten zu Suchanfragen aus, über die Nutzer:innen auf unsere Website gelangen.</p>
 
-            <h3>9. Ihre Rechte</h3>
+            <h3>9. Google Ads und Conversion-Tracking</h3>
+            <p>Wir schalten Anzeigen über Google Ads (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Um zu messen, ob eine Anzeige zu einer Anfrage führt, nutzen wir das Google-Ads-Conversion-Tracking. Dabei setzt Google ein Cookie, wenn Sie über eine unserer Anzeigen auf diese Website kommen. Schicken Sie danach eine Anfrage ab oder klicken Sie auf Anruf oder WhatsApp, erfahren wir nur die Gesamtzahl dieser Aktionen. Wir erhalten keine Informationen, mit denen wir Sie persönlich identifizieren können.</p>
+            <p>Das Conversion-Tracking und das Laden der Google-Skripte erfolgen nur, wenn Sie im Cookie-Hinweis auf „Akzeptieren“ klicken (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Ohne Ihre Einwilligung werden keine Google-Ads-Skripte geladen. Ihre Auswahl speichern wir im lokalen Speicher Ihres Browsers. Sie können sie jederzeit über den Link „Cookie-Einstellungen“ unten auf jeder Seite ändern oder widerrufen. Dabei kann es zu einer Übermittlung von Daten an Google LLC in den USA kommen; Google ist unter dem EU-US Data Privacy Framework zertifiziert. Weitere Informationen: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
+
+            <h3>10. Ihre Rechte</h3>
             <p>Sie haben jederzeit das Recht auf unentgeltliche Auskunft über Ihre gespeicherten personenbezogenen Daten, deren Herkunft und Empfänger und den Zweck der Datenverarbeitung sowie ein Recht auf Berichtigung, Sperrung oder Löschung dieser Daten. Hierzu sowie zu weiteren Fragen zum Thema personenbezogene Daten können Sie sich jederzeit an uns wenden.</p>
             <p>Sie haben zudem das Recht, eine Beschwerde bei der zuständigen Aufsichtsbehörde einzureichen. Die zuständige Aufsichtsbehörde ist: Die Landesbeauftragte für Datenschutz und Informationsfreiheit der Freien Hansestadt Bremen.</p>
 
-            <h3>10. Widerruf Ihrer Einwilligung</h3>
-            <p>Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung möglich. Sie können eine bereits erteilte Einwilligung jederzeit widerrufen. Dazu reicht eine formlose Mitteilung per E-Mail an uns.</p>
+            <h3>11. Widerruf Ihrer Einwilligung</h3>
+            <p>Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung möglich. Sie können eine bereits erteilte Einwilligung jederzeit widerrufen. Dazu reicht eine formlose Mitteilung per E-Mail an uns. Ihre Einwilligung zu Cookies können Sie zusätzlich jederzeit über den Link „Cookie-Einstellungen“ unten auf jeder Seite ändern.</p>
         </div>
     </div>
 
@@ -4937,6 +4942,7 @@
             summary.hidden = true;
             successBox.classList.add('visible');
             renderSuccess(storeRead());
+            window.addEventListener('load', function () { if (window.jonisConversion) window.jonisConversion('anfrage'); });
             storeClear();
             const title = document.getElementById('formSuccessTitle');
             if (title) title.focus({ preventScroll: true });
@@ -5066,6 +5072,7 @@
                 clearTimeout(timer);
                 update();
                 save();
+                if (window.jonisConversion) window.jonisConversion('whatsapp');
                 const url = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(whatsappText(readState()));
                 // Mit 'noopener' liefert window.open immer null, daher opener manuell kappen.
                 const win = window.open(url, '_blank');
@@ -5353,6 +5360,7 @@
     <!-- ============================================
          CLOUDFLARE WEB ANALYTICS (cookieless, DSGVO-freundlich)
          ============================================ -->
+    <script src="/consent.js"></script>
     <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;558d48c00c6d4458ac8390fbc7f5b566&quot;}"></script>
 </body>
 </html>
